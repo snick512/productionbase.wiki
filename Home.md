@@ -10,4 +10,13 @@ If you manage to discover `/i/`, this is code from [Dead Simple Blog](https://gi
 Content is stored in `/content/`
 
 # Staging
-For those interested in seeing updates in real time, you may tour [staging](https://staging.tyclifford.com). Eventually, this repository will have an additional branch specifically for staging. This may have no importance to some people, but I feel it's nice to share experiences as much as possible. 
+For those interested in seeing updates in real-time, you may tour [staging](https://staging.tyclifford.com). Eventually, this repository will have an additional branch specifically for staging. This may have no importance to some people, but I feel it's nice to share experiences as much as possible. 
+
+# Live broadcast
+Spontaneous broadcasts may occur at my [Twitch channel](https://www.twitch.tv/snick512). This is usually where you'll get to see me breaking things in real-time. 
+
+
+# Patreon/Buy Me a Coffee
+Support via: [Patreon](https://patreon.com/tyclifford), [Buy Me a Coffee](https://buymeacoffee.com/tyclifford)
+
+Be safe!

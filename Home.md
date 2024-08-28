@@ -1,5 +1,5 @@
 # What is Production base
-A display of the hackery involved in holding up TyClifford.com, and its associated parts. I'm not a coder, but have figured out ways throughout the years to put together (mostly) desired solutions _that work_ (sometimes barely). So, please feel free to contribute any improvements, including philosophy. 
+A display of the hackery involved in holding up TyClifford.com and its associated parts. I'm not a coder, but have figured out ways throughout the years to put together (mostly) desired solutions _that work_ (sometimes barely). So, please feel free to contribute any improvements, including philosophy. 
 
 # Home page
 The home page is a basic navigation with background video to demo. 
